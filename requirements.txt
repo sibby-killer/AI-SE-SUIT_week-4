@@ -1,0 +1,37 @@
+# Core Dependencies
+streamlit
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+plotly
+
+# AI/ML Libraries
+groq
+openai
+
+# Web & Testing
+selenium
+pytest
+beautifulsoup4
+webdriver-manager
+
+# PDF Generation
+reportlab
+fpdf2
+markdown2
+
+# Utilities
+python-dotenv
+requests
+Pillow
+tqdm
+
+# Jupyter & Development
+jupyter
+ipykernel
+notebook
+
+# Model Serialization
+joblib
